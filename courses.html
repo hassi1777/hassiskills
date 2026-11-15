@@ -1,0 +1,531 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Courses - Hassi Skills</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fas fa-code"></i></span>
+        <span class="logo-text">Hassi<span class="accent">Skills</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav-dropdown">
+          <a href="courses.html" class="nav-dropdown-toggle">
+            Courses <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-inner">
+              <a href="courses.html#web" class="dropdown-item">
+                <span class="di-icon web"><i class="fas fa-globe"></i></span>
+                <div class="di-text">
+                  <strong>Web Development</strong>
+                  <span>HTML, CSS, React, Node.js</span>
+                </div>
+              </a>
+              <a href="courses.html#app" class="dropdown-item">
+                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
+                <div class="di-text">
+                  <strong>App Development</strong>
+                  <span>Flutter, React Native</span>
+                </div>
+              </a>
+              <a href="courses.html#game" class="dropdown-item">
+                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
+                <div class="di-text">
+                  <strong>Game Development</strong>
+                  <span>Unity, Unreal Engine</span>
+                </div>
+              </a>
+              <a href="courses.html#software" class="dropdown-item">
+                <span class="di-icon software"><i class="fas fa-code"></i></span>
+                <div class="di-text">
+                  <strong>Software Development</strong>
+                  <span>Python, Java, DSA</span>
+                </div>
+              </a>
+              <div class="dropdown-footer">
+                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Our <span class="gradient-text">Courses</span></h1>
+      <p>Comprehensive, project-based programs designed by industry experts</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Courses</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSE FILTER -->
+  <section class="filter-section">
+    <div class="container">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All Courses</button>
+        <button class="filter-btn" data-filter="web">Web Dev</button>
+        <button class="filter-btn" data-filter="app">App Dev</button>
+        <button class="filter-btn" data-filter="game">Game Dev</button>
+        <button class="filter-btn" data-filter="software">Software Dev</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEB DEVELOPMENT -->
+  <section class="section course-section" id="web" data-category="web">
+    <div class="container">
+      <div class="course-section-header">
+        <div class="course-section-icon web"><i class="fas fa-globe"></i></div>
+        <div>
+          <span class="section-badge">Track 01</span>
+          <h2>Web Development</h2>
+          <p>Master the complete web stack from frontend to backend</p>
+        </div>
+      </div>
+
+      <div class="curriculum-wrap">
+        <div class="curriculum-overview">
+          <div class="overview-stats">
+            <div class="ov-stat"><i class="fas fa-clock"></i><div><strong>6 Months</strong><span>Duration</span></div></div>
+            <div class="ov-stat"><i class="fas fa-book"></i><div><strong>12 Modules</strong><span>Curriculum</span></div></div>
+            <div class="ov-stat"><i class="fas fa-project-diagram"></i><div><strong>8 Projects</strong><span>Portfolio</span></div></div>
+            <div class="ov-stat"><i class="fas fa-certificate"></i><div><strong>Certificate</strong><span>On Completion</span></div></div>
+          </div>
+          <p class="overview-desc">This course takes you from complete beginner to a confident full-stack web developer. You'll build real applications, work with databases, deploy to the cloud, and be ready to freelance or join a company.</p>
+          <a href="enroll.html?course=web" class="btn-primary">Enroll in Web Dev <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="modules-list">
+          <h3>Course Curriculum</h3>
+          <div class="module-item">
+            <div class="module-num">01</div>
+            <div class="module-info">
+              <h4>HTML & CSS Foundations</h4>
+              <p>Semantic HTML, CSS layouts, Flexbox, Grid, responsive design</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">02</div>
+            <div class="module-info">
+              <h4>JavaScript Essentials</h4>
+              <p>Variables, functions, DOM manipulation, ES6+ features</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">03</div>
+            <div class="module-info">
+              <h4>Advanced JavaScript & TypeScript</h4>
+              <p>Async/await, APIs, TypeScript fundamentals</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">04</div>
+            <div class="module-info">
+              <h4>React & State Management</h4>
+              <p>Components, hooks, Redux, React Router</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">05</div>
+            <div class="module-info">
+              <h4>Next.js & Full-Stack</h4>
+              <p>SSR, API routes, authentication, deployment</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">06</div>
+            <div class="module-info">
+              <h4>Node.js & Express Backend</h4>
+              <p>REST APIs, middleware, authentication with JWT</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">07</div>
+            <div class="module-info">
+              <h4>Database: MongoDB & SQL</h4>
+              <p>CRUD operations, schemas, Mongoose, PostgreSQL basics</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">08</div>
+            <div class="module-info">
+              <h4>Deployment & DevOps Basics</h4>
+              <p>Vercel, Netlify, Docker basics, CI/CD pipelines</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP DEVELOPMENT -->
+  <section class="section course-section alt-bg" id="app" data-category="app">
+    <div class="container">
+      <div class="course-section-header">
+        <div class="course-section-icon app"><i class="fas fa-mobile-alt"></i></div>
+        <div>
+          <span class="section-badge">Track 02</span>
+          <h2>App Development</h2>
+          <p>Build powerful Android & iOS apps that reach millions of users</p>
+        </div>
+      </div>
+
+      <div class="curriculum-wrap">
+        <div class="curriculum-overview">
+          <div class="overview-stats">
+            <div class="ov-stat"><i class="fas fa-clock"></i><div><strong>5 Months</strong><span>Duration</span></div></div>
+            <div class="ov-stat"><i class="fas fa-book"></i><div><strong>10 Modules</strong><span>Curriculum</span></div></div>
+            <div class="ov-stat"><i class="fas fa-project-diagram"></i><div><strong>6 Projects</strong><span>Portfolio</span></div></div>
+            <div class="ov-stat"><i class="fas fa-certificate"></i><div><strong>Certificate</strong><span>On Completion</span></div></div>
+          </div>
+          <p class="overview-desc">Learn to build cross-platform mobile applications from scratch. By the end of this course, you'll have published apps on the Google Play Store and understand the full app development lifecycle.</p>
+          <a href="enroll.html?course=app" class="btn-primary">Enroll in App Dev <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="modules-list">
+          <h3>Course Curriculum</h3>
+          <div class="module-item">
+            <div class="module-num">01</div>
+            <div class="module-info">
+              <h4>Dart Programming Fundamentals</h4>
+              <p>Variables, OOP, null safety, async programming</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">02</div>
+            <div class="module-info">
+              <h4>Flutter UI Basics</h4>
+              <p>Widgets, layouts, Material Design, theming</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">03</div>
+            <div class="module-info">
+              <h4>State Management</h4>
+              <p>Provider, Riverpod, BLoC pattern</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">04</div>
+            <div class="module-info">
+              <h4>Firebase Integration</h4>
+              <p>Auth, Firestore, Cloud Functions, FCM notifications</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">05</div>
+            <div class="module-info">
+              <h4>REST APIs & Networking</h4>
+              <p>HTTP requests, Dio, JSON parsing, error handling</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">06</div>
+            <div class="module-info">
+              <h4>React Native (Bonus Track)</h4>
+              <p>Components, navigation, Expo, connecting to APIs</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">07</div>
+            <div class="module-info">
+              <h4>App Publishing & Monetization</h4>
+              <p>Play Store/App Store deployment, in-app purchases, ads</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GAME DEVELOPMENT -->
+  <section class="section course-section" id="game" data-category="game">
+    <div class="container">
+      <div class="course-section-header">
+        <div class="course-section-icon game"><i class="fas fa-gamepad"></i></div>
+        <div>
+          <span class="section-badge">Track 03</span>
+          <h2>Game Development</h2>
+          <p>Create immersive 2D & 3D games and publish them to the world</p>
+        </div>
+      </div>
+
+      <div class="curriculum-wrap">
+        <div class="curriculum-overview">
+          <div class="overview-stats">
+            <div class="ov-stat"><i class="fas fa-clock"></i><div><strong>6 Months</strong><span>Duration</span></div></div>
+            <div class="ov-stat"><i class="fas fa-book"></i><div><strong>11 Modules</strong><span>Curriculum</span></div></div>
+            <div class="ov-stat"><i class="fas fa-project-diagram"></i><div><strong>5 Games</strong><span>Portfolio</span></div></div>
+            <div class="ov-stat"><i class="fas fa-certificate"></i><div><strong>Certificate</strong><span>On Completion</span></div></div>
+          </div>
+          <p class="overview-desc">Turn your passion for gaming into a professional career. Build 2D and 3D games, understand game physics, AI behavior, and publish your games on platforms like itch.io and Steam.</p>
+          <a href="enroll.html?course=game" class="btn-primary">Enroll in Game Dev <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="modules-list">
+          <h3>Course Curriculum</h3>
+          <div class="module-item">
+            <div class="module-num">01</div>
+            <div class="module-info">
+              <h4>Game Design Fundamentals</h4>
+              <p>Game loops, mechanics, level design, storytelling</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">02</div>
+            <div class="module-info">
+              <h4>C# for Unity</h4>
+              <p>Variables, OOP, MonoBehaviour, coroutines</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">03</div>
+            <div class="module-info">
+              <h4>Unity 2D Games</h4>
+              <p>Sprites, tilemaps, physics, animations, collisions</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">04</div>
+            <div class="module-info">
+              <h4>Unity 3D Games</h4>
+              <p>3D environments, lighting, shaders, materials</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">05</div>
+            <div class="module-info">
+              <h4>Game AI & Enemy Behavior</h4>
+              <p>NavMesh, pathfinding, state machines, enemy AI</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">06</div>
+            <div class="module-info">
+              <h4>UI Systems & Menus</h4>
+              <p>HUD, inventory systems, save/load, settings</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">07</div>
+            <div class="module-info">
+              <h4>Unreal Engine Basics</h4>
+              <p>Blueprints, materials, Unreal editor overview</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">08</div>
+            <div class="module-info">
+              <h4>Publishing & Monetization</h4>
+              <p>Build for PC/Mobile, itch.io, Steam Greenlight</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOFTWARE DEVELOPMENT -->
+  <section class="section course-section alt-bg" id="software" data-category="software">
+    <div class="container">
+      <div class="course-section-header">
+        <div class="course-section-icon software"><i class="fas fa-code"></i></div>
+        <div>
+          <span class="section-badge">Track 04</span>
+          <h2>Software Development</h2>
+          <p>Build solid engineering fundamentals for a long-term tech career</p>
+        </div>
+      </div>
+
+      <div class="curriculum-wrap">
+        <div class="curriculum-overview">
+          <div class="overview-stats">
+            <div class="ov-stat"><i class="fas fa-clock"></i><div><strong>7 Months</strong><span>Duration</span></div></div>
+            <div class="ov-stat"><i class="fas fa-book"></i><div><strong>14 Modules</strong><span>Curriculum</span></div></div>
+            <div class="ov-stat"><i class="fas fa-project-diagram"></i><div><strong>10 Projects</strong><span>Portfolio</span></div></div>
+            <div class="ov-stat"><i class="fas fa-certificate"></i><div><strong>Certificate</strong><span>On Completion</span></div></div>
+          </div>
+          <p class="overview-desc">This is the most comprehensive track. You'll master multiple programming languages, data structures, algorithms, system design, and software engineering practices used by top companies worldwide.</p>
+          <a href="enroll.html?course=software" class="btn-primary">Enroll in Software Dev <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="modules-list">
+          <h3>Course Curriculum</h3>
+          <div class="module-item">
+            <div class="module-num">01</div>
+            <div class="module-info">
+              <h4>Python Programming</h4>
+              <p>Syntax, OOP, file handling, libraries, scripting</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">02</div>
+            <div class="module-info">
+              <h4>Java Fundamentals</h4>
+              <p>Classes, inheritance, collections, JVM</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">03</div>
+            <div class="module-info">
+              <h4>Data Structures</h4>
+              <p>Arrays, linked lists, trees, graphs, heaps</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">04</div>
+            <div class="module-info">
+              <h4>Algorithms</h4>
+              <p>Sorting, searching, dynamic programming, greedy</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">05</div>
+            <div class="module-info">
+              <h4>Object-Oriented Design</h4>
+              <p>SOLID principles, design patterns, clean code</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">06</div>
+            <div class="module-info">
+              <h4>Database Design</h4>
+              <p>SQL, normalization, indexing, stored procedures</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">07</div>
+            <div class="module-info">
+              <h4>System Design</h4>
+              <p>Scalability, microservices, load balancing, caching</p>
+            </div>
+          </div>
+          <div class="module-item">
+            <div class="module-num">08</div>
+            <div class="module-info">
+              <h4>Git & Version Control</h4>
+              <p>Branching, merging, pull requests, CI/CD</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-text">Hassi<span class="accent">Skills</span></span>
+        </a>
+        <p>Pakistan's leading platform for digital skills education.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+          <a href="courses.html" class="nav-dropdown-toggle">
+            Courses <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-inner">
+              <a href="courses.html#web" class="dropdown-item">
+                <span class="di-icon web"><i class="fas fa-globe"></i></span>
+                <div class="di-text">
+                  <strong>Web Development</strong>
+                  <span>HTML, CSS, React, Node.js</span>
+                </div>
+              </a>
+              <a href="courses.html#app" class="dropdown-item">
+                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
+                <div class="di-text">
+                  <strong>App Development</strong>
+                  <span>Flutter, React Native</span>
+                </div>
+              </a>
+              <a href="courses.html#game" class="dropdown-item">
+                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
+                <div class="di-text">
+                  <strong>Game Development</strong>
+                  <span>Unity, Unreal Engine</span>
+                </div>
+              </a>
+              <a href="courses.html#software" class="dropdown-item">
+                <span class="di-icon software"><i class="fas fa-code"></i></span>
+                <div class="di-text">
+                  <strong>Software Development</strong>
+                  <span>Python, Java, DSA</span>
+                </div>
+              </a>
+              <div class="dropdown-footer">
+                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="enroll.html">Enroll</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="#web">Web Development</a></li>
+          <li><a href="#app">App Development</a></li>
+          <li><a href="#game">Game Development</a></li>
+          <li><a href="#software">Software Development</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> info@hassiskills.com</p>
+        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 HassisSkills. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,302 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact - Hassi Skills</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fas fa-code"></i></span>
+        <span class="logo-text">Hassi<span class="accent">Skills</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li class="nav-dropdown">
+          <a href="courses.html" class="nav-dropdown-toggle">
+            Courses <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-inner">
+              <a href="courses.html#web" class="dropdown-item">
+                <span class="di-icon web"><i class="fas fa-globe"></i></span>
+                <div class="di-text">
+                  <strong>Web Development</strong>
+                  <span>HTML, CSS, React, Node.js</span>
+                </div>
+              </a>
+              <a href="courses.html#app" class="dropdown-item">
+                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
+                <div class="di-text">
+                  <strong>App Development</strong>
+                  <span>Flutter, React Native</span>
+                </div>
+              </a>
+              <a href="courses.html#game" class="dropdown-item">
+                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
+                <div class="di-text">
+                  <strong>Game Development</strong>
+                  <span>Unity, Unreal Engine</span>
+                </div>
+              </a>
+              <a href="courses.html#software" class="dropdown-item">
+                <span class="di-icon software"><i class="fas fa-code"></i></span>
+                <div class="di-text">
+                  <strong>Software Development</strong>
+                  <span>Python, Java, DSA</span>
+                </div>
+              </a>
+              <div class="dropdown-footer">
+                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Get In <span class="gradient-text">Touch</span></h1>
+      <p>Have questions? We'd love to hear from you.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT INFO CARDS -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-cards">
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-phone"></i></div>
+          <h4>Call Us</h4>
+          <p>Mon–Sat, 9am–6pm</p>
+          <a href="tel:+923001234567">+92 300 1234567</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+          <h4>Email Us</h4>
+          <p>We reply within 24 hours</p>
+          <a href="mailto:info@hassiskills.com">info@hassiskills.com</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fab fa-whatsapp"></i></div>
+          <h4>WhatsApp</h4>
+          <p>Quick support & queries</p>
+          <a href="https://wa.me/923001234567">Chat on WhatsApp</a>
+        </div>
+        <div class="contact-info-card">
+          <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <h4>Visit Us</h4>
+          <p>Lahore, Pakistan</p>
+          <a href="#">Get Directions</a>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM + MAP -->
+      <div class="contact-layout">
+        <div class="contact-form-wrap">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm" class="enroll-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cName">Your Name <span class="req">*</span></label>
+                <input type="text" id="cName" placeholder="Ali Hassan" required/>
+              </div>
+              <div class="form-group">
+                <label for="cEmail">Email <span class="req">*</span></label>
+                <input type="email" id="cEmail" placeholder="ali@example.com" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <input type="text" id="cSubject" placeholder="Course inquiry, enrollment help..."/>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Message <span class="req">*</span></label>
+              <textarea id="cMessage" rows="6" placeholder="Write your message here..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+          <div class="form-success" id="contactSuccess" style="display:none;">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+          </div>
+        </div>
+
+        <div class="map-wrap">
+          <h3>Find Us</h3>
+          <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt"></i>
+            <p>Hassi Skills Campus</p>
+            <span>Lahore, Punjab, Pakistan</span>
+            <div class="map-details">
+              <p><i class="fas fa-clock"></i> Mon–Sat: 9:00 AM – 6:00 PM</p>
+              <p><i class="fas fa-parking"></i> Parking Available</p>
+              <p><i class="fas fa-wifi"></i> Free Campus WiFi</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL LINKS -->
+  <section class="section alt-bg">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">Stay Connected</span>
+        <h2 class="section-title">Follow Us on Social Media</h2>
+        <p class="section-sub">Get daily tips, updates, and free tutorials on our social channels</p>
+      </div>
+      <div class="social-cards">
+        <a href="#" class="social-card facebook">
+          <i class="fab fa-facebook"></i>
+          <div>
+            <strong>Facebook</strong>
+            <span>@HassisSkills</span>
+          </div>
+          <span class="followers">12K Followers</span>
+        </a>
+        <a href="#" class="social-card instagram">
+          <i class="fab fa-instagram"></i>
+          <div>
+            <strong>Instagram</strong>
+            <span>@HassisSkills</span>
+          </div>
+          <span class="followers">8K Followers</span>
+        </a>
+        <a href="#" class="social-card youtube">
+          <i class="fab fa-youtube"></i>
+          <div>
+            <strong>YouTube</strong>
+            <span>Hassi Skills</span>
+          </div>
+          <span class="followers">25K Subscribers</span>
+        </a>
+        <a href="#" class="social-card linkedin">
+          <i class="fab fa-linkedin"></i>
+          <div>
+            <strong>LinkedIn</strong>
+            <span>Hassi Skills</span>
+          </div>
+          <span class="followers">5K Connections</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-text">Hassi<span class="accent">Skills</span></span>
+        </a>
+        <p>Pakistan's leading platform for digital skills education.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+          <a href="courses.html" class="nav-dropdown-toggle">
+            Courses <i class="fas fa-chevron-down"></i>
+          </a>
+          <div class="dropdown-menu">
+            <div class="dropdown-inner">
+              <a href="courses.html#web" class="dropdown-item">
+                <span class="di-icon web"><i class="fas fa-globe"></i></span>
+                <div class="di-text">
+                  <strong>Web Development</strong>
+                  <span>HTML, CSS, React, Node.js</span>
+                </div>
+              </a>
+              <a href="courses.html#app" class="dropdown-item">
+                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
+                <div class="di-text">
+                  <strong>App Development</strong>
+                  <span>Flutter, React Native</span>
+                </div>
+              </a>
+              <a href="courses.html#game" class="dropdown-item">
+                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
+                <div class="di-text">
+                  <strong>Game Development</strong>
+                  <span>Unity, Unreal Engine</span>
+                </div>
+              </a>
+              <a href="courses.html#software" class="dropdown-item">
+                <span class="di-icon software"><i class="fas fa-code"></i></span>
+                <div class="di-text">
+                  <strong>Software Development</strong>
+                  <span>Python, Java, DSA</span>
+                </div>
+              </a>
+              <div class="dropdown-footer">
+                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="enroll.html">Enroll</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Courses</h4>
+        <ul>
+          <li><a href="courses.html#web">Web Development</a></li>
+          <li><a href="courses.html#app">App Development</a></li>
+          <li><a href="courses.html#game">Game Development</a></li>
+          <li><a href="courses.html#software">Software Development</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact Us</h4>
+        <p><i class="fas fa-envelope"></i> info@hassiskills.com</p>
+        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 HassisSkills. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

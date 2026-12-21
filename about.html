@@ -1,338 +1,239 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About Us - Hassi Skills</title>
-  <link rel="stylesheet" href="css/style.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — HassiSkills</title>
+  <meta name="description" content="HassiSkills is a practical digital skills institute in Pakistan focused on project-based learning in web, app, game and software development." />
+  <meta property="og:title" content="About Us — HassiSkills" />
+  <meta property="og:description" content="Our mission: practical, project-based digital skills training that leads to real careers." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('hassiskills-theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
+  <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-icon"><i class="fas fa-code"></i></span>
+      <a href="index.html" class="logo" aria-label="HassiSkills home">
+        <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
         <span class="logo-text">Hassi<span class="accent">Skills</span></span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li class="nav-dropdown">
-          <a href="courses.html" class="nav-dropdown-toggle">
-            Courses <i class="fas fa-chevron-down"></i>
-          </a>
-          <div class="dropdown-menu">
-            <div class="dropdown-inner">
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="courses.html" class="nav-dropdown-toggle" aria-haspopup="true">
+              Courses <i class="fa-solid fa-chevron-down chev"></i>
+            </a>
+            <div class="dropdown-menu">
               <a href="courses.html#web" class="dropdown-item">
-                <span class="di-icon web"><i class="fas fa-globe"></i></span>
-                <div class="di-text">
-                  <strong>Web Development</strong>
-                  <span>HTML, CSS, React, Node.js</span>
-                </div>
+                <span class="di-icon web"><i class="fa-solid fa-globe"></i></span>
+                <span class="di-text"><strong>Web Development</strong><span>HTML, CSS, JavaScript, React, Node.js</span></span>
               </a>
               <a href="courses.html#app" class="dropdown-item">
-                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
-                <div class="di-text">
-                  <strong>App Development</strong>
-                  <span>Flutter, React Native</span>
-                </div>
+                <span class="di-icon app"><i class="fa-solid fa-mobile-screen"></i></span>
+                <span class="di-text"><strong>App Development</strong><span>Flutter, React Native, Firebase</span></span>
               </a>
               <a href="courses.html#game" class="dropdown-item">
-                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
-                <div class="di-text">
-                  <strong>Game Development</strong>
-                  <span>Unity, Unreal Engine</span>
-                </div>
+                <span class="di-icon game"><i class="fa-solid fa-gamepad"></i></span>
+                <span class="di-text"><strong>Game Development</strong><span>Unity, C#, Unreal Engine</span></span>
               </a>
               <a href="courses.html#software" class="dropdown-item">
-                <span class="di-icon software"><i class="fas fa-code"></i></span>
-                <div class="di-text">
-                  <strong>Software Development</strong>
-                  <span>Python, Java, DSA</span>
-                </div>
+                <span class="di-icon software"><i class="fa-solid fa-laptop-code"></i></span>
+                <span class="di-text"><strong>Software Development</strong><span>Python, Java, Data Structures</span></span>
               </a>
-              <div class="dropdown-footer">
-                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
-              </div>
+              <a href="courses.html" class="dropdown-footer">View all courses <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-          </div>
-        </li>
-        <li><a href="about.html" class="active">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
-      </ul>
+          </li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta-item"><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
+        </ul>
+      </nav>
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
         </button>
-        <button class="hamburger" id="hamburger">
+        <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- PAGE HEADER -->
-  <section class="page-header">
-    <div class="container">
-      <h1>About <span class="gradient-text">Hassi Skills</span></h1>
-      <p>Our story, mission, and the team behind Pakistan's fastest-growing tech education platform</p>
-      <div class="breadcrumb">
-        <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>About</span>
-      </div>
+  <section class="page-hero">
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="container page-hero-inner">
+      <span class="hero-badge"><span class="pulse-dot"></span> About HassiSkills</span>
+      <h1>Skills That Lead to Careers</h1>
+      <p>We started HassiSkills with a simple belief: students in Pakistan deserve practical, honest, project-based tech education — not just certificates.</p>
     </div>
   </section>
 
-  <!-- MISSION -->
-  <section class="section">
-    <div class="container about-mission">
-      <div class="mission-text">
-        <span class="section-badge">Our Mission</span>
-        <h2>Empowering Pakistan's<br/><span class="gradient-text">Next Generation</span> of Developers</h2>
-        <p>Hassi Skills was founded with a single belief: every talented student in Pakistan deserves access to world-class tech education, regardless of their background or location.</p>
-        <p>We bridge the gap between traditional education and industry demand by offering practical, project-based courses taught by real working professionals. Our students don't just learn theory — they build, create, and launch real products.</p>
-        <div class="mission-values">
-          <div class="value-item"><i class="fas fa-bullseye"></i> Practical over theoretical</div>
-          <div class="value-item"><i class="fas fa-heart"></i> Students first, always</div>
-          <div class="value-item"><i class="fas fa-rocket"></i> Industry-relevant skills</div>
-          <div class="value-item"><i class="fas fa-hands-helping"></i> Community-driven learning</div>
-        </div>
-      </div>
-      <div class="mission-image">
-        <div class="about-visual">
-          <div class="about-stat-card">
-            <span class="big-num">2020</span>
-            <span>Founded</span>
-          </div>
-          <div class="about-stat-card highlight">
-            <span class="big-num">5,000+</span>
-            <span>Students Trained</span>
-          </div>
-          <div class="about-stat-card">
-            <span class="big-num">95%</span>
-            <span>Job Placement Rate</span>
-          </div>
-          <div class="about-stat-card">
-            <span class="big-num">20+</span>
-            <span>Expert Instructors</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STORY -->
-  <section class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Our Story</span>
-        <h2 class="section-title">How It All Started</h2>
-      </div>
-      <div class="story-timeline">
-        <div class="timeline-item">
-          <div class="timeline-year">2020</div>
-          <div class="timeline-content">
-            <h4>The Beginning</h4>
-            <p>Hassi Skills started as a small YouTube channel sharing free web development tutorials in Urdu. Within months, we had over 10,000 subscribers hungry for more structured learning.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">2021</div>
-          <div class="timeline-content">
-            <h4>First Courses Launched</h4>
-            <p>We launched our first paid courses — Web Development and App Development — with 200 students in the first batch. The response was overwhelming.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">2022</div>
-          <div class="timeline-content">
-            <h4>Expanding the Platform</h4>
-            <p>Added Game Development and Software Development tracks. Reached 1,000 enrolled students and established our first physical learning center in Lahore.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">2023</div>
-          <div class="timeline-content">
-            <h4>Going National</h4>
-            <p>Expanded online to students across Pakistan, Afghanistan, and the Pakistani diaspora worldwide. Partnered with tech companies for job placements.</p>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-year">2025</div>
-          <div class="timeline-content">
-            <h4>5,000+ Students Strong</h4>
-            <p>Today we have over 5,000 students, 20+ instructors, and a thriving alumni network of working developers across the globe. The journey continues.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TEAM -->
+  <!-- Mission / Vision -->
   <section class="section">
     <div class="container">
-      <div class="section-header">
-        <span class="section-badge">The Team</span>
-        <h2 class="section-title">Meet Our Instructors</h2>
-        <p class="section-sub">Industry professionals who bring real-world experience to every lesson</p>
+      <div class="mv-grid">
+        <article class="mv-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-bullseye"></i></span>
+          <h2>Our Mission</h2>
+          <p>To make professional digital skills accessible to every student in Pakistan through structured roadmaps, real projects and mentorship — so learning leads to employment, freelancing and independence.</p>
+        </article>
+        <article class="mv-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-eye"></i></span>
+          <h2>Our Vision</h2>
+          <p>A generation of Pakistani developers, designers and creators building products for local and global markets, with skills proven by portfolios rather than paper alone.</p>
+        </article>
       </div>
-      <div class="team-grid">
-        <div class="team-card">
-          <div class="team-avatar" style="background: linear-gradient(135deg, #6366f1, #8b5cf6);">AH</div>
-          <h4>Ahmed Hussain</h4>
-          <span class="team-role">Lead Web Developer</span>
-          <p>8+ years at top tech companies. Full-stack expert in React, Node.js, and cloud architecture.</p>
-          <div class="team-skills">
-            <span>React</span><span>Node.js</span><span>AWS</span>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar" style="background: linear-gradient(135deg, #06b6d4, #3b82f6);">FK</div>
-          <h4>Fatima Khan</h4>
-          <span class="team-role">Mobile Dev Expert</span>
-          <p>Former Google engineer with 6 years of Flutter and React Native experience. 15+ published apps.</p>
-          <div class="team-skills">
-            <span>Flutter</span><span>Firebase</span><span>iOS</span>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444);">UR</div>
-          <h4>Usman Raza</h4>
-          <span class="team-role">Game Dev Instructor</span>
-          <p>Indie game developer with 5 published Unity games. Teaches game design, C#, and Unreal Engine.</p>
-          <div class="team-skills">
-            <span>Unity</span><span>C#</span><span>Unreal</span>
-          </div>
-        </div>
-        <div class="team-card">
-          <div class="team-avatar" style="background: linear-gradient(135deg, #10b981, #06b6d4);">SM</div>
-          <h4>Sara Malik</h4>
-          <span class="team-role">Software Engineering Lead</span>
-          <p>CS graduate with 7 years at software firms. Expert in algorithms, system design, and Python/Java.</p>
-          <div class="team-skills">
-            <span>Python</span><span>Java</span><span>DSA</span>
-          </div>
-        </div>
+
+      <div class="about-stats reveal">
+        <div class="about-stat"><strong>4</strong><span>Career Tracks</span></div>
+        <div class="about-stat"><strong>25+</strong><span>Portfolio Projects</span></div>
+        <div class="about-stat"><strong>6</strong><span>Modules per Track</span></div>
+        <div class="about-stat"><strong>100%</strong><span>Practical Learning</span></div>
       </div>
     </div>
   </section>
 
-  <!-- CERTIFICATIONS & PARTNERSHIPS -->
-  <section class="section alt-bg">
+  <!-- Values -->
+  <section class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-badge">Recognition</span>
-        <h2 class="section-title">Certifications & Partners</h2>
-        <p class="section-sub">Our certificates are recognized by leading companies and hiring partners</p>
+        <span class="section-badge">Our Values</span>
+        <h2 class="section-title">How We Teach</h2>
+        <p class="section-sub">Four principles shape every course, lesson and project at HassiSkills.</p>
       </div>
-      <div class="partners-grid">
-        <div class="partner-card"><i class="fab fa-google"></i><span>Google Developer</span></div>
-        <div class="partner-card"><i class="fab fa-microsoft"></i><span>Microsoft Learn</span></div>
-        <div class="partner-card"><i class="fab fa-aws"></i><span>AWS Partner</span></div>
-        <div class="partner-card"><i class="fab fa-unity"></i><span>Unity Learn</span></div>
-        <div class="partner-card"><i class="fab fa-github"></i><span>GitHub Education</span></div>
-        <div class="partner-card"><i class="fas fa-graduation-cap"></i><span>HEC Recognized</span></div>
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-hammer"></i></span>
+          <h3>Learn by Building</h3>
+          <p>Concepts are taught through projects. If you cannot build it, you have not learned it yet — so we build constantly.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-route"></i></span>
+          <h3>Clear Roadmaps</h3>
+          <p>No random tutorials. Every track is a step-by-step path from fundamentals to advanced, job-ready skills.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-handshake"></i></span>
+          <h3>Honest Guidance</h3>
+          <p>Realistic timelines, real expectations and career advice based on what the market actually demands.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-people-group"></i></span>
+          <h3>Community First</h3>
+          <p>Students learn faster together. Peer reviews, group projects and shared progress keep motivation high.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-award"></i></span>
+          <h3>Quality Over Quantity</h3>
+          <p>Limited batch sizes so every student receives feedback, code reviews and personal attention.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-rocket"></i></span>
+          <h3>Career Focused</h3>
+          <p>Portfolios, CVs, interview preparation and freelancing guidance are part of every program.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
+  <!-- Journey -->
+  <section class="section">
+    <div class="container narrow">
+      <div class="section-header">
+        <span class="section-badge">The Student Journey</span>
+        <h2 class="section-title">From First Lesson to First Job</h2>
+      </div>
+      <ol class="timeline">
+        <li class="reveal">
+          <span class="timeline-dot"></span>
+          <div><strong>Foundation</strong><p>Core concepts and tools, taught with small daily exercises that build confidence fast.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="timeline-dot"></span>
+          <div><strong>Guided Projects</strong><p>Step-by-step projects with mentor feedback, code reviews and best practices.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="timeline-dot"></span>
+          <div><strong>Independent Capstone</strong><p>Your own complete project — designed, built and presented by you.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="timeline-dot"></span>
+          <div><strong>Career Launch</strong><p>Portfolio polish, CV review, interview preparation and freelancing guidance.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <section class="cta-section">
+    <canvas id="ctaCanvas" aria-hidden="true"></canvas>
     <div class="container cta-inner">
-      <h2>Join Our Growing Community</h2>
-      <p>Become part of Pakistan's most ambitious tech education movement.</p>
-      <a href="enroll.html" class="btn-primary btn-lg">Start Your Journey <i class="fas fa-arrow-right"></i></a>
+      <h2>Join the Next Batch</h2>
+      <p>Start building the skills your future depends on. Enrollment takes two minutes.</p>
+      <a href="enroll.html" class="btn btn-primary btn-lg">Enroll Now <i class="fa-solid fa-arrow-right"></i></a>
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo">
-          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
           <span class="logo-text">Hassi<span class="accent">Skills</span></span>
         </a>
-        <p>Pakistan's leading platform for digital skills education.</p>
+        <p>Practical digital skills education in Pakistan. Learn, build and grow your tech career with project-based training.</p>
         <div class="social-links">
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-      <div class="footer-links">
-        <h4>Quick Links</h4>
+      <nav class="footer-links" aria-label="Quick links">
+        <h3>Quick Links</h3>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li class="nav-dropdown">
-          <a href="courses.html" class="nav-dropdown-toggle">
-            Courses <i class="fas fa-chevron-down"></i>
-          </a>
-          <div class="dropdown-menu">
-            <div class="dropdown-inner">
-              <a href="courses.html#web" class="dropdown-item">
-                <span class="di-icon web"><i class="fas fa-globe"></i></span>
-                <div class="di-text">
-                  <strong>Web Development</strong>
-                  <span>HTML, CSS, React, Node.js</span>
-                </div>
-              </a>
-              <a href="courses.html#app" class="dropdown-item">
-                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
-                <div class="di-text">
-                  <strong>App Development</strong>
-                  <span>Flutter, React Native</span>
-                </div>
-              </a>
-              <a href="courses.html#game" class="dropdown-item">
-                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
-                <div class="di-text">
-                  <strong>Game Development</strong>
-                  <span>Unity, Unreal Engine</span>
-                </div>
-              </a>
-              <a href="courses.html#software" class="dropdown-item">
-                <span class="di-icon software"><i class="fas fa-code"></i></span>
-                <div class="di-text">
-                  <strong>Software Development</strong>
-                  <span>Python, Java, DSA</span>
-                </div>
-              </a>
-              <div class="dropdown-footer">
-                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </li>
+          <li><a href="courses.html">Courses</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="enroll.html">Enroll</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
+      </nav>
+      <nav class="footer-links" aria-label="Courses">
+        <h3>Courses</h3>
         <ul>
           <li><a href="courses.html#web">Web Development</a></li>
           <li><a href="courses.html#app">App Development</a></li>
           <li><a href="courses.html#game">Game Development</a></li>
           <li><a href="courses.html#software">Software Development</a></li>
         </ul>
-      </div>
+      </nav>
       <div class="footer-contact">
-        <h4>Contact Us</h4>
-        <p><i class="fas fa-envelope"></i> info@hassiskills.com</p>
-        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
-        <p><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</p>
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-envelope"></i> info@hassiskills.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 0000000</p>
+        <p><i class="fa-solid fa-location-dot"></i> Chiniot, Punjab, Pakistan</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 HassisSkills. All rights reserved.</p>
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> HassiSkills. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

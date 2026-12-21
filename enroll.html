@@ -1,390 +1,252 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
-  <meta charset="UTF-8"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Enroll Now - Hassi Skills</title>
-  <link rel="stylesheet" href="css/style.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enroll — HassiSkills</title>
+  <meta name="description" content="Enroll in a HassiSkills career track: Web Development, App Development, Game Development or Software Development. Two-minute enrollment form." />
+  <meta property="og:title" content="Enroll — HassiSkills" />
+  <meta property="og:description" content="Reserve your seat in the next HassiSkills batch." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('hassiskills-theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
+  <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-icon"><i class="fas fa-code"></i></span>
+      <a href="index.html" class="logo" aria-label="HassiSkills home">
+        <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
         <span class="logo-text">Hassi<span class="accent">Skills</span></span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html">Home</a></li>
-        <li class="nav-dropdown">
-          <a href="courses.html" class="nav-dropdown-toggle">
-            Courses <i class="fas fa-chevron-down"></i>
-          </a>
-          <div class="dropdown-menu">
-            <div class="dropdown-inner">
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="courses.html" class="nav-dropdown-toggle" aria-haspopup="true">
+              Courses <i class="fa-solid fa-chevron-down chev"></i>
+            </a>
+            <div class="dropdown-menu">
               <a href="courses.html#web" class="dropdown-item">
-                <span class="di-icon web"><i class="fas fa-globe"></i></span>
-                <div class="di-text">
-                  <strong>Web Development</strong>
-                  <span>HTML, CSS, React, Node.js</span>
-                </div>
+                <span class="di-icon web"><i class="fa-solid fa-globe"></i></span>
+                <span class="di-text"><strong>Web Development</strong><span>HTML, CSS, JavaScript, React, Node.js</span></span>
               </a>
               <a href="courses.html#app" class="dropdown-item">
-                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
-                <div class="di-text">
-                  <strong>App Development</strong>
-                  <span>Flutter, React Native</span>
-                </div>
+                <span class="di-icon app"><i class="fa-solid fa-mobile-screen"></i></span>
+                <span class="di-text"><strong>App Development</strong><span>Flutter, React Native, Firebase</span></span>
               </a>
               <a href="courses.html#game" class="dropdown-item">
-                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
-                <div class="di-text">
-                  <strong>Game Development</strong>
-                  <span>Unity, Unreal Engine</span>
-                </div>
+                <span class="di-icon game"><i class="fa-solid fa-gamepad"></i></span>
+                <span class="di-text"><strong>Game Development</strong><span>Unity, C#, Unreal Engine</span></span>
               </a>
               <a href="courses.html#software" class="dropdown-item">
-                <span class="di-icon software"><i class="fas fa-code"></i></span>
-                <div class="di-text">
-                  <strong>Software Development</strong>
-                  <span>Python, Java, DSA</span>
-                </div>
+                <span class="di-icon software"><i class="fa-solid fa-laptop-code"></i></span>
+                <span class="di-text"><strong>Software Development</strong><span>Python, Java, Data Structures</span></span>
               </a>
-              <div class="dropdown-footer">
-                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
-              </div>
+              <a href="courses.html" class="dropdown-footer">View all courses <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-          </div>
-        </li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="enroll.html" class="btn-nav active">Enroll Now</a></li>
-      </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta-item"><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
+        </ul>
+      </nav>
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
         </button>
-        <button class="hamburger" id="hamburger">
+        <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- PAGE HEADER -->
-  <section class="page-header">
-    <div class="container">
-      <h1>Enroll <span class="gradient-text">Today</span></h1>
-      <p>Take the first step toward your tech career — seats are limited!</p>
-      <div class="breadcrumb">
-        <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> <span>Enroll</span>
-      </div>
+  <section class="page-hero">
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="container page-hero-inner">
+      <span class="hero-badge"><span class="pulse-dot"></span> Limited seats per batch</span>
+      <h1>Enroll at HassiSkills</h1>
+      <p>Complete the form below to reserve your seat. Our team will contact you to confirm your batch and next steps.</p>
     </div>
   </section>
 
-  <!-- ENROLL SECTION -->
   <section class="section">
-    <div class="container enroll-layout">
+    <div class="container">
+      <div class="enroll-grid">
+        <aside class="enroll-side reveal">
+          <h2>What Happens Next?</h2>
+          <ol class="next-steps">
+            <li>
+              <span class="step-num small">1</span>
+              <div><strong>Submit the form</strong><p>Tell us who you are and which track you want to join.</p></div>
+            </li>
+            <li>
+              <span class="step-num small">2</span>
+              <div><strong>Confirmation call</strong><p>We contact you within one working day to confirm your seat and batch schedule.</p></div>
+            </li>
+            <li>
+              <span class="step-num small">3</span>
+              <div><strong>Start learning</strong><p>Get access to your course roadmap, community and first module.</p></div>
+            </li>
+          </ol>
+          <div class="enroll-assure">
+            <p><i class="fa-solid fa-circle-check"></i> Beginner friendly — no experience needed</p>
+            <p><i class="fa-solid fa-circle-check"></i> Project-based curriculum with mentorship</p>
+            <p><i class="fa-solid fa-circle-check"></i> Certificate on completion</p>
+            <p><i class="fa-solid fa-circle-check"></i> Lifetime access to course materials</p>
+          </div>
+          <p class="enroll-help">Need help choosing? <a href="contact.html">Talk to our team</a> first.</p>
+        </aside>
 
-      <!-- FORM -->
-      <div class="enroll-form-wrap">
-        <div class="form-card">
-          <h3><i class="fas fa-user-graduate"></i> Student Enrollment Form</h3>
-          <form id="enrollForm" class="enroll-form" novalidate>
-
+        <div class="form-card reveal">
+          <h2>Enrollment Form</h2>
+          <p class="form-sub">All fields marked with * are required.</p>
+          <form id="enrollForm" novalidate>
             <div class="form-row">
               <div class="form-group">
-                <label for="firstName">First Name <span class="req">*</span></label>
-                <input type="text" id="firstName" placeholder="Ali" required/>
-                <span class="form-error" id="firstNameError"></span>
+                <label for="firstName">First Name *</label>
+                <input type="text" id="firstName" name="firstName" placeholder="First name" autocomplete="given-name" />
+                <span class="field-error" id="firstNameError"></span>
               </div>
               <div class="form-group">
-                <label for="lastName">Last Name <span class="req">*</span></label>
-                <input type="text" id="lastName" placeholder="Hassan" required/>
-                <span class="form-error" id="lastNameError"></span>
+                <label for="lastName">Last Name *</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Last name" autocomplete="family-name" />
+                <span class="field-error" id="lastNameError"></span>
               </div>
             </div>
-
-            <div class="form-group">
-              <label for="email">Email Address <span class="req">*</span></label>
-              <input type="email" id="email" placeholder="ali@example.com" required/>
-              <span class="form-error" id="emailError"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="phone">Phone Number <span class="req">*</span></label>
-              <input type="tel" id="phone" placeholder="+92 300 1234567" required/>
-              <span class="form-error" id="phoneError"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="city">City <span class="req">*</span></label>
-              <select id="city" required>
-                <option value="">Select your city</option>
-                <option>Lahore</option>
-                <option>Karachi</option>
-                <option>Islamabad</option>
-                <option>Rawalpindi</option>
-                <option>Faisalabad</option>
-                <option>Multan</option>
-                <option>Peshawar</option>
-                <option>Quetta</option>
-                <option>Other</option>
-              </select>
-              <span class="form-error" id="cityError"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="course">Select Course <span class="req">*</span></label>
-              <select id="course" required>
-                <option value="">Choose a course</option>
-                <option value="web">Web Development (6 Months)</option>
-                <option value="app">App Development (5 Months)</option>
-                <option value="game">Game Development (6 Months)</option>
-                <option value="software">Software Development (7 Months)</option>
-              </select>
-              <span class="form-error" id="courseError"></span>
-            </div>
-
-            <div class="form-group">
-              <label for="experience">Your Current Experience Level</label>
-              <div class="radio-group">
-                <label class="radio-item">
-                  <input type="radio" name="experience" value="beginner" checked/>
-                  <span>Complete Beginner</span>
-                </label>
-                <label class="radio-item">
-                  <input type="radio" name="experience" value="some"/>
-                  <span>Some Knowledge</span>
-                </label>
-                <label class="radio-item">
-                  <input type="radio" name="experience" value="intermediate"/>
-                  <span>Intermediate</span>
-                </label>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
+                <span class="field-error" id="emailError"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+92 3XX XXXXXXX" autocomplete="tel" />
+                <span class="field-error" id="phoneError"></span>
               </div>
             </div>
-
+            <div class="form-row">
+              <div class="form-group">
+                <label for="city">City *</label>
+                <select id="city" name="city">
+                  <option value="">Select your city</option>
+                  <option>Chiniot</option>
+                  <option>Faisalabad</option>
+                  <option>Lahore</option>
+                  <option>Karachi</option>
+                  <option>Islamabad</option>
+                  <option>Rawalpindi</option>
+                  <option>Multan</option>
+                  <option>Peshawar</option>
+                  <option>Quetta</option>
+                  <option>Other</option>
+                </select>
+                <span class="field-error" id="cityError"></span>
+              </div>
+              <div class="form-group">
+                <label for="course">Select Course *</label>
+                <select id="course" name="course">
+                  <option value="">Select a course</option>
+                  <option value="web">Web Development (6 Months)</option>
+                  <option value="app">App Development (5 Months)</option>
+                  <option value="game">Game Development (6 Months)</option>
+                  <option value="software">Software Development (7 Months)</option>
+                </select>
+                <span class="field-error" id="courseError"></span>
+              </div>
+            </div>
             <div class="form-group">
-              <label for="message">Why do you want to join? (Optional)</label>
-              <textarea id="message" rows="4" placeholder="Tell us about your goals and motivation..."></textarea>
+              <label for="experience">Experience Level</label>
+              <select id="experience" name="experience">
+                <option value="beginner">Complete Beginner</option>
+                <option value="basic">Some Basics</option>
+                <option value="intermediate">Intermediate</option>
+              </select>
             </div>
-
-            <div class="form-check">
-              <input type="checkbox" id="agree" required/>
-              <label for="agree">I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></label>
+            <div class="form-group">
+              <label for="message">Anything we should know? (optional)</label>
+              <textarea id="message" name="message" rows="3" placeholder="Your goals, questions, preferred timing..."></textarea>
             </div>
-            <span class="form-error" id="agreeError"></span>
-
-            <button type="submit" class="btn-primary btn-full" id="submitBtn">
-              Submit Enrollment <i class="fas fa-paper-plane"></i>
-            </button>
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" id="agree" />
+                <span>I agree to be contacted by HassiSkills about my enrollment. *</span>
+              </label>
+              <span class="field-error" id="agreeError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Submit Enrollment <i class="fa-solid fa-arrow-right"></i></button>
           </form>
-
-          <!-- SUCCESS STATE -->
-          <div class="form-success" id="formSuccess" style="display:none;">
-            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-            <h3>Enrollment Submitted!</h3>
-            <p>Thank you for enrolling at Hassi Skills! Our team will contact you within 24 hours to confirm your seat and share payment details.</p>
-            <a href="courses.html" class="btn-primary">Browse Courses</a>
-          </div>
-        </div>
-      </div>
-
-      <!-- SIDEBAR INFO -->
-      <div class="enroll-sidebar">
-        <div class="sidebar-card">
-          <h4><i class="fas fa-gift"></i> What You Get</h4>
-          <ul class="benefit-list">
-            <li><i class="fas fa-check"></i> Lifetime course access</li>
-            <li><i class="fas fa-check"></i> Industry certificate</li>
-            <li><i class="fas fa-check"></i> Project portfolio</li>
-            <li><i class="fas fa-check"></i> 1-on-1 mentorship sessions</li>
-            <li><i class="fas fa-check"></i> Job placement support</li>
-            <li><i class="fas fa-check"></i> Private student community</li>
-            <li><i class="fas fa-check"></i> Recorded sessions</li>
-          </ul>
-        </div>
-
-        <div class="sidebar-card">
-          <h4><i class="fas fa-tags"></i> Course Fees</h4>
-          <div class="price-list">
-            <div class="price-item">
-              <span><i class="fas fa-globe"></i> Web Development</span>
-              <strong>PKR 25,000</strong>
-            </div>
-            <div class="price-item">
-              <span><i class="fas fa-mobile-alt"></i> App Development</span>
-              <strong>PKR 22,000</strong>
-            </div>
-            <div class="price-item">
-              <span><i class="fas fa-gamepad"></i> Game Development</span>
-              <strong>PKR 25,000</strong>
-            </div>
-            <div class="price-item">
-              <span><i class="fas fa-code"></i> Software Development</span>
-              <strong>PKR 28,000</strong>
-            </div>
-          </div>
-          <p class="price-note">Installment plans available. Contact us for details.</p>
-        </div>
-
-        <div class="sidebar-card contact-quick">
-          <h4><i class="fas fa-headset"></i> Need Help?</h4>
-          <p>Our enrollment team is available Monday–Saturday, 9am–6pm.</p>
-          <a href="tel:+923001234567" class="contact-quick-btn"><i class="fas fa-phone"></i> +92 300 1234567</a>
-          <a href="https://wa.me/923001234567" class="contact-quick-btn whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section alt-bg">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">FAQ</span>
-        <h2 class="section-title">Frequently Asked Questions</h2>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>Do I need prior coding knowledge to join?</span>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>No! All our courses start from the absolute basics. If you can use a computer, you can start learning with us.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>Are classes online or in-person?</span>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>We offer both options. Our online platform lets you learn from anywhere in Pakistan or abroad. We also have a physical campus in Lahore for in-person learners.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>Can I pay in installments?</span>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Yes, we offer flexible installment plans. You can pay in 2–3 installments. Contact our team after submitting the enrollment form for details.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>Will I get a certificate?</span>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>Yes! Upon completing the course and final project, you'll receive a Hassi Skills certificate recognized by our hiring partners.</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <div class="faq-question" onclick="toggleFaq(this)">
-            <span>What if I miss a class?</span>
-            <i class="fas fa-chevron-down"></i>
-          </div>
-          <div class="faq-answer">
-            <p>All live sessions are recorded and available on your student dashboard within 24 hours. You can catch up at your own pace.</p>
+          <div class="form-success" id="formSuccess" hidden>
+            <span class="success-icon"><i class="fa-solid fa-circle-check"></i></span>
+            <h3>Enrollment Received</h3>
+            <p>Thank you for choosing HassiSkills. Our team will contact you within one working day to confirm your seat and batch details.</p>
+            <a href="courses.html" class="btn btn-primary">Explore Your Course</a>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo">
-          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
           <span class="logo-text">Hassi<span class="accent">Skills</span></span>
         </a>
-        <p>Pakistan's leading platform for digital skills education.</p>
+        <p>Practical digital skills education in Pakistan. Learn, build and grow your tech career with project-based training.</p>
         <div class="social-links">
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-      <div class="footer-links">
-        <h4>Quick Links</h4>
+      <nav class="footer-links" aria-label="Quick links">
+        <h3>Quick Links</h3>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li class="nav-dropdown">
-          <a href="courses.html" class="nav-dropdown-toggle">
-            Courses <i class="fas fa-chevron-down"></i>
-          </a>
-          <div class="dropdown-menu">
-            <div class="dropdown-inner">
-              <a href="courses.html#web" class="dropdown-item">
-                <span class="di-icon web"><i class="fas fa-globe"></i></span>
-                <div class="di-text">
-                  <strong>Web Development</strong>
-                  <span>HTML, CSS, React, Node.js</span>
-                </div>
-              </a>
-              <a href="courses.html#app" class="dropdown-item">
-                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
-                <div class="di-text">
-                  <strong>App Development</strong>
-                  <span>Flutter, React Native</span>
-                </div>
-              </a>
-              <a href="courses.html#game" class="dropdown-item">
-                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
-                <div class="di-text">
-                  <strong>Game Development</strong>
-                  <span>Unity, Unreal Engine</span>
-                </div>
-              </a>
-              <a href="courses.html#software" class="dropdown-item">
-                <span class="di-icon software"><i class="fas fa-code"></i></span>
-                <div class="di-text">
-                  <strong>Software Development</strong>
-                  <span>Python, Java, DSA</span>
-                </div>
-              </a>
-              <div class="dropdown-footer">
-                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </li>
+          <li><a href="courses.html">Courses</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="enroll.html">Enroll</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
+      </nav>
+      <nav class="footer-links" aria-label="Courses">
+        <h3>Courses</h3>
         <ul>
           <li><a href="courses.html#web">Web Development</a></li>
           <li><a href="courses.html#app">App Development</a></li>
           <li><a href="courses.html#game">Game Development</a></li>
           <li><a href="courses.html#software">Software Development</a></li>
         </ul>
-      </div>
+      </nav>
       <div class="footer-contact">
-        <h4>Contact Us</h4>
-        <p><i class="fas fa-envelope"></i> info@hassiskills.com</p>
-        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
-        <p><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</p>
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-envelope"></i> info@hassiskills.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 0000000</p>
+        <p><i class="fa-solid fa-location-dot"></i> Chiniot, Punjab, Pakistan</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 HassisSkills. All rights reserved.</p>
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> HassiSkills. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

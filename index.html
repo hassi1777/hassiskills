@@ -2,327 +2,368 @@
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hassi Skills - Learn. Build. Grow.</title>
-  <link rel="stylesheet" href="css/style.css"/>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HassiSkills — Learn. Build. Grow.</title>
+  <meta name="description" content="HassiSkills is a practical digital skills institute in Pakistan. Learn Web Development, App Development, Game Development and Software Development through project-based training." />
+  <meta property="og:title" content="HassiSkills — Learn. Build. Grow." />
+  <meta property="og:description" content="Project-based courses in Web, App, Game and Software Development. Practical skills, real projects, career-ready training." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='44' font-family='Arial, sans-serif' font-size='34' font-weight='bold' fill='white' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E" />
+  <script>
+    // Apply saved theme before first paint (no flash)
+    (function () {
+      var t = localStorage.getItem('hassiskills-theme');
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 </head>
 <body>
 
-  <!-- NAVBAR -->
-  <nav class="navbar" id="navbar">
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="logo">
-        <span class="logo-icon"><i class="fas fa-code"></i></span>
+      <a href="index.html" class="logo" aria-label="HassiSkills home">
+        <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
         <span class="logo-text">Hassi<span class="accent">Skills</span></span>
       </a>
-      <ul class="nav-links" id="navLinks">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li class="nav-dropdown">
-          <a href="courses.html" class="nav-dropdown-toggle">
-            Courses <i class="fas fa-chevron-down"></i>
-          </a>
-          <div class="dropdown-menu">
-            <div class="dropdown-inner">
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li class="nav-dropdown">
+            <a href="courses.html" class="nav-dropdown-toggle" aria-haspopup="true">
+              Courses <i class="fa-solid fa-chevron-down chev"></i>
+            </a>
+            <div class="dropdown-menu">
               <a href="courses.html#web" class="dropdown-item">
-                <span class="di-icon web"><i class="fas fa-globe"></i></span>
-                <div class="di-text">
-                  <strong>Web Development</strong>
-                  <span>HTML, CSS, React, Node.js</span>
-                </div>
+                <span class="di-icon web"><i class="fa-solid fa-globe"></i></span>
+                <span class="di-text"><strong>Web Development</strong><span>HTML, CSS, JavaScript, React, Node.js</span></span>
               </a>
               <a href="courses.html#app" class="dropdown-item">
-                <span class="di-icon app"><i class="fas fa-mobile-alt"></i></span>
-                <div class="di-text">
-                  <strong>App Development</strong>
-                  <span>Flutter, React Native</span>
-                </div>
+                <span class="di-icon app"><i class="fa-solid fa-mobile-screen"></i></span>
+                <span class="di-text"><strong>App Development</strong><span>Flutter, React Native, Firebase</span></span>
               </a>
               <a href="courses.html#game" class="dropdown-item">
-                <span class="di-icon game"><i class="fas fa-gamepad"></i></span>
-                <div class="di-text">
-                  <strong>Game Development</strong>
-                  <span>Unity, Unreal Engine</span>
-                </div>
+                <span class="di-icon game"><i class="fa-solid fa-gamepad"></i></span>
+                <span class="di-text"><strong>Game Development</strong><span>Unity, C#, Unreal Engine</span></span>
               </a>
               <a href="courses.html#software" class="dropdown-item">
-                <span class="di-icon software"><i class="fas fa-code"></i></span>
-                <div class="di-text">
-                  <strong>Software Development</strong>
-                  <span>Python, Java, DSA</span>
-                </div>
+                <span class="di-icon software"><i class="fa-solid fa-laptop-code"></i></span>
+                <span class="di-text"><strong>Software Development</strong><span>Python, Java, Data Structures</span></span>
               </a>
-              <div class="dropdown-footer">
-                <a href="courses.html">View All Courses <i class="fas fa-arrow-right"></i></a>
-              </div>
+              <a href="courses.html" class="dropdown-footer">View all courses <i class="fa-solid fa-arrow-right"></i></a>
             </div>
-          </div>
-        </li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
-      </ul>
+          </li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li class="nav-cta-item"><a href="enroll.html" class="btn-nav">Enroll Now</a></li>
+        </ul>
+      </nav>
+
       <div class="nav-actions">
-        <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
-          <i class="fas fa-moon" id="themeIcon"></i>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle theme">
+          <i class="fa-solid fa-moon" id="themeIcon"></i>
         </button>
-        <button class="hamburger" id="hamburger">
+        <button class="icon-btn hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- HERO -->
+  <!-- ============ HERO ============ -->
   <section class="hero">
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow" aria-hidden="true"></div>
     <div class="container hero-inner">
       <div class="hero-content">
-        <span class="hero-badge"><i class="fas fa-bolt"></i> Pakistan's #1 Digital Skills Platform</span>
-        <h1 class="hero-title">Master Digital Skills<br/><span class="gradient-text">Build Your Future</span></h1>
-        <p class="hero-desc">Join thousands of students learning Web Development, App Development, Game Development, and Software Engineering at Hassi Skills — practical, project-based, and job-ready.</p>
+        <span class="hero-badge"><span class="pulse-dot"></span> Admissions open — new batch starting soon</span>
+        <h1 class="hero-title">Master Digital Skills.<br /><span class="gradient-text">Build Your Future.</span></h1>
+        <p class="hero-desc">HassiSkills offers practical, project-based training in Web Development, App Development, Game Development and Software Development — designed to take you from fundamentals to job-ready skills.</p>
         <div class="hero-btns">
-          <a href="courses.html" class="btn-primary">Explore Courses <i class="fas fa-arrow-right"></i></a>
-          <a href="enroll.html" class="btn-secondary">Enroll Now</a>
+          <a href="courses.html" class="btn btn-primary">Explore Courses <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="enroll.html" class="btn btn-ghost-light">Enroll Now</a>
         </div>
-        <div class="hero-stats">
-          <div class="stat"><span class="stat-num">5,000+</span><span class="stat-label">Students</span></div>
-          <div class="stat-divider"></div>
-          <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Courses</span></div>
-          <div class="stat-divider"></div>
-          <div class="stat"><span class="stat-num">95%</span><span class="stat-label">Job Rate</span></div>
+        <dl class="hero-stats">
+          <div class="stat"><dt>4</dt><dd>Career Tracks</dd></div>
+          <div class="stat"><dt>25+</dt><dd>Hands-on Projects</dd></div>
+          <div class="stat"><dt>100%</dt><dd>Practical Learning</dd></div>
+        </dl>
+      </div>
+
+      <div class="hero-panel" aria-hidden="true">
+        <div class="panel-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="panel-title">your-first-project.js</span>
+        </div>
+        <pre class="panel-code"><code><span class="tok-kw">const</span> student = <span class="tok-str">"You"</span>;
+<span class="tok-kw">const</span> skills = [<span class="tok-str">"Web"</span>, <span class="tok-str">"Apps"</span>,
+                <span class="tok-str">"Games"</span>, <span class="tok-str">"Software"</span>];
+
+<span class="tok-fn">learn</span>(skills)
+  .<span class="tok-fn">build</span>(<span class="tok-str">"real projects"</span>)
+  .<span class="tok-fn">grow</span>(<span class="tok-str">"your career"</span>);
+
+<span class="tok-com">// Your journey starts here</span></code></pre>
+        <div class="panel-foot">
+          <span><i class="fa-solid fa-circle-check"></i> Project-based</span>
+          <span><i class="fa-solid fa-circle-check"></i> Mentor support</span>
+          <span><i class="fa-solid fa-circle-check"></i> Certificate</span>
         </div>
       </div>
-      <div class="hero-visual">
-        <div class="hero-card-wrap">
-          <div class="floating-card card1"><i class="fab fa-html5"></i> HTML & CSS</div>
-          <div class="floating-card card2"><i class="fab fa-react"></i> React</div>
-          <div class="floating-card card3"><i class="fas fa-mobile-alt"></i> Flutter</div>
-          <div class="floating-card card4"><i class="fas fa-gamepad"></i> Unity</div>
-          <div class="hero-circle">
-            <i class="fas fa-laptop-code"></i>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero-wave">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--bg-secondary)"/>
-      </svg>
     </div>
   </section>
 
-  <!-- MARQUEE -->
-  <section class="marquee-section">
-    <div class="marquee-track">
-      <span><i class="fab fa-html5"></i> HTML5</span>
-      <span><i class="fab fa-css3-alt"></i> CSS3</span>
-      <span><i class="fab fa-js"></i> JavaScript</span>
-      <span><i class="fab fa-react"></i> React</span>
-      <span><i class="fab fa-node-js"></i> Node.js</span>
-      <span><i class="fab fa-python"></i> Python</span>
-      <span><i class="fab fa-android"></i> Android</span>
-      <span><i class="fas fa-gamepad"></i> Unity</span>
-      <span><i class="fab fa-swift"></i> Swift</span>
-      <span><i class="fab fa-flutter"></i> Flutter</span>
-      <span><i class="fab fa-html5"></i> HTML5</span>
-      <span><i class="fab fa-css3-alt"></i> CSS3</span>
-      <span><i class="fab fa-js"></i> JavaScript</span>
-      <span><i class="fab fa-react"></i> React</span>
-      <span><i class="fab fa-node-js"></i> Node.js</span>
-      <span><i class="fab fa-python"></i> Python</span>
-      <span><i class="fab fa-android"></i> Android</span>
-      <span><i class="fas fa-gamepad"></i> Unity</span>
+  <!-- ============ TECH STRIP ============ -->
+  <section class="tech-strip" aria-label="Technologies you will learn">
+    <div class="container tech-row">
+      <span><i class="fa-brands fa-html5"></i> HTML5</span>
+      <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+      <span><i class="fa-brands fa-js"></i> JavaScript</span>
+      <span><i class="fa-brands fa-react"></i> React</span>
+      <span><i class="fa-brands fa-node-js"></i> Node.js</span>
+      <span><i class="fa-brands fa-python"></i> Python</span>
+      <span><i class="fa-brands fa-flutter"></i> Flutter</span>
+      <span><i class="fa-brands fa-unity"></i> Unity</span>
     </div>
   </section>
 
-  <!-- FEATURED COURSES -->
+  <!-- ============ FEATURED COURSES ============ -->
   <section class="section" id="featured">
     <div class="container">
       <div class="section-header">
         <span class="section-badge">Our Programs</span>
-        <h2 class="section-title">What You'll Learn</h2>
-        <p class="section-sub">Choose from our carefully crafted programs designed to get you job-ready fast.</p>
+        <h2 class="section-title">What You Will Learn</h2>
+        <p class="section-sub">Four focused career tracks, each built around real projects, modern tools and skills employers actually ask for.</p>
       </div>
+
       <div class="courses-grid">
-
-        <div class="course-card">
-          <div class="course-icon web"><i class="fas fa-globe"></i></div>
-          <div class="course-tag">Most Popular</div>
+        <article class="course-card reveal">
+          <div class="course-top">
+            <span class="course-icon web"><i class="fa-solid fa-globe"></i></span>
+            <span class="course-tag">Most Popular</span>
+          </div>
           <h3>Web Development</h3>
-          <p>From HTML basics to full-stack apps with React, Node.js, and databases. Build real websites from day one.</p>
+          <p>From HTML fundamentals to full-stack applications with React, Node.js and databases. Build and deploy real websites from day one.</p>
           <ul class="course-skills">
-            <li><i class="fas fa-check"></i> HTML, CSS, JavaScript</li>
-            <li><i class="fas fa-check"></i> React & Next.js</li>
-            <li><i class="fas fa-check"></i> Node.js & MongoDB</li>
+            <li><i class="fa-solid fa-check"></i> HTML, CSS &amp; JavaScript</li>
+            <li><i class="fa-solid fa-check"></i> React &amp; modern frontend</li>
+            <li><i class="fa-solid fa-check"></i> Node.js, APIs &amp; MongoDB</li>
           </ul>
           <div class="course-meta">
-            <span><i class="fas fa-clock"></i> 6 Months</span>
-            <span><i class="fas fa-signal"></i> Beginner–Pro</span>
+            <span><i class="fa-regular fa-clock"></i> 6 Months</span>
+            <span><i class="fa-solid fa-signal"></i> Beginner to Pro</span>
           </div>
-          <a href="courses.html#web" class="course-btn">Learn More</a>
-        </div>
+          <a href="courses.html#web" class="course-btn">View Course Details <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
 
-        <div class="course-card">
-          <div class="course-icon app"><i class="fas fa-mobile-alt"></i></div>
+        <article class="course-card reveal">
+          <div class="course-top">
+            <span class="course-icon app"><i class="fa-solid fa-mobile-screen"></i></span>
+          </div>
           <h3>App Development</h3>
-          <p>Build Android and iOS apps using Flutter & React Native. Learn UI/UX, APIs, and app deployment.</p>
+          <p>Design and build Android and iOS applications with Flutter and React Native, including UI design, APIs and store deployment.</p>
           <ul class="course-skills">
-            <li><i class="fas fa-check"></i> Flutter & Dart</li>
-            <li><i class="fas fa-check"></i> React Native</li>
-            <li><i class="fas fa-check"></i> Firebase & APIs</li>
+            <li><i class="fa-solid fa-check"></i> Flutter &amp; Dart</li>
+            <li><i class="fa-solid fa-check"></i> React Native</li>
+            <li><i class="fa-solid fa-check"></i> Firebase &amp; REST APIs</li>
           </ul>
           <div class="course-meta">
-            <span><i class="fas fa-clock"></i> 5 Months</span>
-            <span><i class="fas fa-signal"></i> Beginner–Pro</span>
+            <span><i class="fa-regular fa-clock"></i> 5 Months</span>
+            <span><i class="fa-solid fa-signal"></i> Beginner to Pro</span>
           </div>
-          <a href="courses.html#app" class="course-btn">Learn More</a>
-        </div>
+          <a href="courses.html#app" class="course-btn">View Course Details <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
 
-        <div class="course-card">
-          <div class="course-icon game"><i class="fas fa-gamepad"></i></div>
+        <article class="course-card reveal">
+          <div class="course-top">
+            <span class="course-icon game"><i class="fa-solid fa-gamepad"></i></span>
+          </div>
           <h3>Game Development</h3>
-          <p>Design and build 2D/3D games using Unity and Unreal Engine. From concept to published game.</p>
+          <p>Learn how games are designed and built with Unity and Unreal Engine — from your first 2D game to a published 3D project.</p>
           <ul class="course-skills">
-            <li><i class="fas fa-check"></i> Unity & C#</li>
-            <li><i class="fas fa-check"></i> Unreal Engine</li>
-            <li><i class="fas fa-check"></i> Game Design & Physics</li>
+            <li><i class="fa-solid fa-check"></i> Unity &amp; C#</li>
+            <li><i class="fa-solid fa-check"></i> Unreal Engine basics</li>
+            <li><i class="fa-solid fa-check"></i> Game design &amp; physics</li>
           </ul>
           <div class="course-meta">
-            <span><i class="fas fa-clock"></i> 6 Months</span>
-            <span><i class="fas fa-signal"></i> Beginner–Pro</span>
+            <span><i class="fa-regular fa-clock"></i> 6 Months</span>
+            <span><i class="fa-solid fa-signal"></i> Beginner to Pro</span>
           </div>
-          <a href="courses.html#game" class="course-btn">Learn More</a>
-        </div>
+          <a href="courses.html#game" class="course-btn">View Course Details <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
 
-        <div class="course-card">
-          <div class="course-icon software"><i class="fas fa-code"></i></div>
+        <article class="course-card reveal">
+          <div class="course-top">
+            <span class="course-icon software"><i class="fa-solid fa-laptop-code"></i></span>
+          </div>
           <h3>Software Development</h3>
-          <p>Master software engineering: data structures, algorithms, system design, and professional coding practices.</p>
+          <p>Core computer science and professional engineering practice: data structures, algorithms, system design and clean code.</p>
           <ul class="course-skills">
-            <li><i class="fas fa-check"></i> Python & Java</li>
-            <li><i class="fas fa-check"></i> DSA & Algorithms</li>
-            <li><i class="fas fa-check"></i> System Design</li>
+            <li><i class="fa-solid fa-check"></i> Python &amp; Java</li>
+            <li><i class="fa-solid fa-check"></i> Data structures &amp; algorithms</li>
+            <li><i class="fa-solid fa-check"></i> System design fundamentals</li>
           </ul>
           <div class="course-meta">
-            <span><i class="fas fa-clock"></i> 7 Months</span>
-            <span><i class="fas fa-signal"></i> Beginner–Pro</span>
+            <span><i class="fa-regular fa-clock"></i> 7 Months</span>
+            <span><i class="fa-solid fa-signal"></i> Beginner to Pro</span>
           </div>
-          <a href="courses.html#software" class="course-btn">Learn More</a>
-        </div>
-
+          <a href="courses.html#software" class="course-btn">View Course Details <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
       </div>
+
       <div class="section-cta">
-        <a href="courses.html" class="btn-primary">View All Courses <i class="fas fa-arrow-right"></i></a>
+        <a href="courses.html" class="btn btn-primary">View All Courses <i class="fa-solid fa-arrow-right"></i></a>
       </div>
     </div>
   </section>
 
-  <!-- WHY US -->
-  <section class="section why-section">
+  <!-- ============ WHY US ============ -->
+  <section class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-badge">Why Hassi Skills</span>
-        <h2 class="section-title">Why Students Choose Us</h2>
+        <span class="section-badge">Why HassiSkills</span>
+        <h2 class="section-title">Built for Practical Results</h2>
+        <p class="section-sub">No theory-only lectures. Every program is structured around building, feedback and a portfolio you can show.</p>
       </div>
+
       <div class="why-grid">
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-project-diagram"></i></div>
-          <h4>Project-Based Learning</h4>
-          <p>Every course includes real projects you can add to your portfolio from day one.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-chalkboard-teacher"></i></div>
-          <h4>Expert Instructors</h4>
-          <p>Learn from industry professionals with years of real-world experience.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-certificate"></i></div>
-          <h4>Certified Courses</h4>
-          <p>Earn recognized certificates that boost your resume and credibility.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-users"></i></div>
-          <h4>Community Support</h4>
-          <p>Join our active student community for help, networking, and collaboration.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-briefcase"></i></div>
-          <h4>Career Placement</h4>
-          <p>We help you land your first job with resume reviews and interview prep.</p>
-        </div>
-        <div class="why-card">
-          <div class="why-icon"><i class="fas fa-infinity"></i></div>
-          <h4>Lifetime Access</h4>
-          <p>Access your course content and updates forever after enrollment.</p>
-        </div>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-diagram-project"></i></span>
+          <h3>Project-Based Learning</h3>
+          <p>Every course includes guided and independent projects that go straight into your portfolio.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
+          <h3>Guided Mentorship</h3>
+          <p>Structured lessons with mentor feedback, code reviews and clear weekly goals.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-certificate"></i></span>
+          <h3>Certificate of Completion</h3>
+          <p>Earn a verifiable certificate on completing your program and final project.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-users"></i></span>
+          <h3>Student Community</h3>
+          <p>Learn alongside other students, share progress and collaborate on projects.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-briefcase"></i></span>
+          <h3>Career Preparation</h3>
+          <p>Portfolio guidance, CV reviews and interview preparation for your first role or freelance work.</p>
+        </article>
+        <article class="why-card reveal">
+          <span class="why-icon"><i class="fa-solid fa-infinity"></i></span>
+          <h3>Lifetime Access</h3>
+          <p>Keep access to your course materials and future updates after enrollment.</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- TESTIMONIALS -->
-  <section class="section testimonials-section">
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-badge">How It Works</span>
+        <h2 class="section-title">Start in Three Steps</h2>
+      </div>
+      <div class="steps-grid">
+        <article class="step-card reveal">
+          <span class="step-num">01</span>
+          <h3>Choose Your Track</h3>
+          <p>Pick the career track that fits your goal — web, apps, games or software — and review the full curriculum.</p>
+        </article>
+        <article class="step-card reveal">
+          <span class="step-num">02</span>
+          <h3>Enroll Online</h3>
+          <p>Submit the enrollment form in two minutes. Our team confirms your seat and batch details.</p>
+        </article>
+        <article class="step-card reveal">
+          <span class="step-num">03</span>
+          <h3>Learn, Build, Graduate</h3>
+          <p>Follow the structured roadmap, complete real projects and graduate with a portfolio and certificate.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="section section-alt">
     <div class="container">
       <div class="section-header">
         <span class="section-badge">Student Stories</span>
         <h2 class="section-title">What Our Students Say</h2>
       </div>
       <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p>"Hassi Skills changed my life. I went from zero coding knowledge to landing a frontend job in 7 months!"</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">AK</div>
-            <div><strong>Ahmed Khan</strong><span>Web Developer at TechCorp</span></div>
+        <figure class="testimonial-card reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
           </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p>"The app development course is insanely practical. I published my first Flutter app within 3 months of joining."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">SA</div>
-            <div><strong>Sara Ali</strong><span>Mobile Developer, Freelancer</span></div>
+          <blockquote>“I started with zero coding knowledge. The project-based approach meant I had real websites in my portfolio within the first two months.”</blockquote>
+          <figcaption>
+            <span class="author-avatar">AK</span>
+            <span class="author-meta"><strong>Ahmed Khan</strong><span>Web Development Graduate</span></span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
           </div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
-          <p>"I always dreamed of making games. The Unity course here made that dream real. Best investment I ever made."</p>
-          <div class="testimonial-author">
-            <div class="author-avatar">UH</div>
-            <div><strong>Usman Hussain</strong><span>Game Developer, Indie Studio</span></div>
+          <blockquote>“The app development course is very practical. I built and published my first Flutter app before the course even ended.”</blockquote>
+          <figcaption>
+            <span class="author-avatar">SA</span>
+            <span class="author-meta"><strong>Sara Ali</strong><span>App Development Graduate</span></span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial-card reveal">
+          <div class="stars" aria-label="Rated 5 out of 5">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
           </div>
-        </div>
+          <blockquote>“I always wanted to make games. The Unity track took me from basics to a complete playable game, step by step.”</blockquote>
+          <figcaption>
+            <span class="author-avatar">UH</span>
+            <span class="author-meta"><strong>Usman Hussain</strong><span>Game Development Graduate</span></span>
+          </figcaption>
+        </figure>
       </div>
     </div>
   </section>
 
-  <!-- CTA BANNER -->
+  <!-- ============ CTA ============ -->
   <section class="cta-section">
+    <canvas id="ctaCanvas" aria-hidden="true"></canvas>
     <div class="container cta-inner">
       <h2>Ready to Start Your Journey?</h2>
-      <p>Enroll today and get access to world-class digital skill training. Limited seats available!</p>
-      <a href="enroll.html" class="btn-primary btn-lg">Start Learning Today <i class="fas fa-arrow-right"></i></a>
+      <p>Seats in each batch are limited so every student gets proper guidance. Reserve your place today.</p>
+      <a href="enroll.html" class="btn btn-primary btn-lg">Start Learning Today <i class="fa-solid fa-arrow-right"></i></a>
     </div>
   </section>
 
-  <!-- FOOTER -->
+  <!-- ============ FOOTER ============ -->
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo">
-          <span class="logo-icon"><i class="fas fa-code"></i></span>
+          <span class="logo-mark"><i class="fa-solid fa-code"></i></span>
           <span class="logo-text">Hassi<span class="accent">Skills</span></span>
         </a>
-        <p>Pakistan's leading platform for digital skills education. Learn, build, and grow your tech career.</p>
+        <p>Practical digital skills education in Pakistan. Learn, build and grow your tech career with project-based training.</p>
         <div class="social-links">
-          <a href="#"><i class="fab fa-facebook"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
       </div>
-      <div class="footer-links">
-        <h4>Quick Links</h4>
+      <nav class="footer-links" aria-label="Quick links">
+        <h3>Quick Links</h3>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="courses.html">Courses</a></li>
@@ -330,28 +371,30 @@
           <li><a href="enroll.html">Enroll</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="footer-links">
-        <h4>Courses</h4>
+      </nav>
+      <nav class="footer-links" aria-label="Courses">
+        <h3>Courses</h3>
         <ul>
           <li><a href="courses.html#web">Web Development</a></li>
           <li><a href="courses.html#app">App Development</a></li>
           <li><a href="courses.html#game">Game Development</a></li>
           <li><a href="courses.html#software">Software Development</a></li>
         </ul>
-      </div>
+      </nav>
       <div class="footer-contact">
-        <h4>Contact Us</h4>
-        <p><i class="fas fa-envelope"></i> info@hassiskills.com</p>
-        <p><i class="fas fa-phone"></i> +92 300 1234567</p>
-        <p><i class="fas fa-map-marker-alt"></i> Lahore, Pakistan</p>
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-envelope"></i> info@hassiskills.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 0000000</p>
+        <p><i class="fa-solid fa-location-dot"></i> Chiniot, Punjab, Pakistan</p>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>&copy; 2025 HassisSkills. All rights reserved.</p>
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> HassiSkills. All rights reserved.</p>
+      </div>
     </div>
   </footer>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>

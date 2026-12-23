@@ -226,33 +226,6 @@ ul, ol { list-style: none; }
 .hero-stats dt { font-size: 1.7rem; font-weight: 800; letter-spacing: -.02em; }
 .hero-stats dd { font-size: .85rem; color: #93a9c9; margin-top: 2px; }
 
-/* Hero code panel */
-.hero-panel {
-  background: rgba(13, 24, 48, .72); border: 1px solid rgba(96, 165, 250, .28);
-  border-radius: 18px; backdrop-filter: blur(10px);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, .45);
-  overflow: hidden; animation: floaty 7s ease-in-out infinite;
-}
-@keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-.panel-head {
-  display: flex; align-items: center; gap: 8px; padding: 14px 18px;
-  border-bottom: 1px solid rgba(255, 255, 255, .08);
-}
-.panel-head .dot { width: 11px; height: 11px; border-radius: 50%; }
-.dot.red { background: #f87171; } .dot.yellow { background: #fbbf24; } .dot.green { background: #34d399; }
-.panel-title { margin-left: 10px; font-size: .82rem; color: #93a9c9; font-family: 'JetBrains Mono', Consolas, monospace; }
-.panel-code {
-  padding: 24px; font-family: 'JetBrains Mono', Consolas, 'Courier New', monospace;
-  font-size: .92rem; line-height: 1.75; color: #dbeafe; overflow-x: auto;
-}
-.tok-kw { color: #c084fc; } .tok-str { color: #7dd3fc; }
-.tok-fn { color: #60a5fa; } .tok-com { color: #64748b; font-style: italic; }
-.panel-foot {
-  display: flex; flex-wrap: wrap; gap: 18px; padding: 16px 24px;
-  border-top: 1px solid rgba(255, 255, 255, .08); font-size: .85rem; color: #b9c9e2;
-}
-.panel-foot i { color: #34d399; margin-right: 6px; }
-
 /* ---------- Tech strip ---------- */
 .tech-strip { border-bottom: 1px solid var(--border); background: var(--bg); }
 .tech-row {
@@ -281,7 +254,7 @@ ul, ol { list-style: none; }
 .reveal.visible { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1; transform: none; transition: none; }
-  .hero-panel, .pulse-dot { animation: none; }
+  .pulse-dot { animation: none; }
   html { scroll-behavior: auto; }
 }
 
@@ -608,7 +581,6 @@ ul, ol { list-style: none; }
   .courses-grid { grid-template-columns: repeat(2, 1fr); }
   .why-grid, .testimonials-grid, .steps-grid { grid-template-columns: repeat(2, 1fr); }
   .hero-inner { grid-template-columns: 1fr; gap: 48px; }
-  .hero-panel { max-width: 560px; }
   .course-columns { grid-template-columns: 1fr; gap: 40px; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -653,7 +625,6 @@ ul, ol { list-style: none; }
   .footer-grid { grid-template-columns: 1fr; gap: 36px; padding: 56px 0 40px; }
   .filter-row { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 14px; }
   .filter-btn { flex: none; }
-  .panel-code { font-size: .8rem; padding: 18px; }
 }
 
 /* ---------- Hero glowing orb ----------
